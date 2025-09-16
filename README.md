@@ -106,7 +106,7 @@ You can deploy the production build (`dist` folder) to any static hosting servic
 ---
 
 ## 🙏 Credits
-- Built by Arpit Gupta for a job application round
+- Built by Dipti Talan for a job application round
 - UI inspired by modern dashboard designs
 - Icons by [Lucide](https://lucide.dev/)
 
