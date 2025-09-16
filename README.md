@@ -18,9 +18,6 @@ ContentHub is a modern, responsive, and customizable content dashboard that allo
 
 ---
 
-### Demo Video
-[Watch the demo on YouTube](https://drive.google.com/file/d/1VF37cTqVXmZv-kZfE0_Uchf4juds-HHD/view?usp=sharing)
-
 
 
 ---
